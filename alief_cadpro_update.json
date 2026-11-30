@@ -1,17 +1,17 @@
 {
  "product": "ALIEF_CADPRO",
- "version": "2.2.0",
- "date": "2026-11-28",
- "notes": "Versi 2.2: garis baru tampil di atas isian/hasil import; dialog Hatch and Gradient (warna, gradient, pick points cepat, select objects); acad.ctb: index hitam, true color tetap; file .acp tidak lagi berubah menjadi ZIP di WhatsApp; MATCHPROP teks (bold/italic/underline/arah); dynamic block: edit/hapus parameter dan dua distance; linetype DWG/DXF ikut diimpor; import PDF: area tertutup, clip, isian digabung",
+ "version": "2.3.0",
+ "date": "2026-11-30",
+ "notes": "Versi 2.3: library Equipment (192 gambar: meja kursi, kamar tidur, toilet, dapur, orang, kendaraan, mesin, pintu jendela) - perintah LIBINSERT; ikon ribbon dipulihkan (di 2.2.0 banyak tombol tampil sebagai huruf)",
  "min_launcher": 1,
  "packages": [
   {
    "name": "app",
-   "file": "app-2.2.0.zip",
-   "size": 10420063,
-   "sha256": "c904dc1ee704dedc68d98c1fe49c67f578da495e3d9b37155b7aea0ebac8496e",
-   "url": "https://raw.githubusercontent.com/aliefen/alief-cadpro-update/main/app-2.2.0.zip"
+   "file": "app-2.3.0.zip",
+   "size": 18574944,
+   "sha256": "e2be4136778836bb781682fac35141a9f683d4df196b35f5d7f7cbdee6187af4",
+   "url": "https://raw.githubusercontent.com/aliefen/alief-cadpro-update/main/app-2.3.0.zip"
   }
  ],
- "sig": "Zf1v+3bilz7vkJ23AEY6D1Fq3dq2q7z2atZy2GPqQCduNuv1FfRCH7IIBt4a60M5xyKnmFhF1XnkPjpNhKDDCQ=="
+ "sig": "3aFqAHXaXYjAwD64e+WmxoXCiWDa1+F1h15R3LtFJ609Z7HAENwrfgP57+DxClAuQyyH4c84xQZl/omw2yKoDQ=="
 }
