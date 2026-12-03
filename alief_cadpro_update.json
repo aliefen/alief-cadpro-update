@@ -1,17 +1,17 @@
 {
  "product": "ALIEF_CADPRO",
- "version": "2.4.2",
+ "version": "2.5.0",
  "date": "2026-12-03",
- "notes": "Versi 2.4.2: Save As DWG/DXF diperbaiki - gambar tidak lagi 'lari' di AutoCAD/ZWCAD (block dengan base point bukan 0,0,0 kini ditulis di tempatnya) dan simbol tidak lagi menjadi blok hijau (lubang/island hatch ditulis seperti AutoCAD); extents dan tampilan awal ikut ditulis; teks di dalam block bisa diklik dan diedit dengan klik 2x; Properties: Justify dan properti teks untuk banyak teks (*VARIES*). PENTING: simpan ulang DWG dari file .acp aslinya",
+ "notes": "Versi 2.5: plot preview menampilkan seluruh kertas (zoom/pan/Zoom Window/Fit, tombol Plot); plot scale bisa diubah (memilih/mengetik skala mematikan Fit to paper, Fit menampilkan skala sebenarnya, mm/inch, scale lineweights); GROUP/UNGROUP/GROUPEDIT (Ctrl+Shift+A); Block Editor bisa membuka block di dalam block; NODE (Make Node) dengan koordinat X,Y,Z, NODEEXPORT ke Excel/CSV, NODEIMPORT, NODETABLE, NODENUM",
  "min_launcher": 1,
  "packages": [
   {
    "name": "app",
-   "file": "app-2.4.2.zip",
-   "size": 18907370,
-   "sha256": "36c4f290ebe69a92a4ad78aed14dcec5bc525d1732ac56d3d61a0423a904cafd",
-   "url": "https://raw.githubusercontent.com/aliefen/alief-cadpro-update/main/app-2.4.2.zip"
+   "file": "app-2.5.0.zip",
+   "size": 19284381,
+   "sha256": "e4a4c0d916bc2a0f0074c80c057632d8667c3ac8f28e01d0c4574abf0b6a56b7",
+   "url": "https://raw.githubusercontent.com/aliefen/alief-cadpro-update/main/app-2.5.0.zip"
   }
  ],
- "sig": "aSPBTVoLSBIiJcxMcnAHV0RrI8cC+HL6SYlnF/NiFPgitikjqS68W+BCCOdTaHf+Dznxa+TJMBLKuc00r5iWBQ=="
+ "sig": "m661CXaQbQmt4BIqhF2y9qzkNFixRBhKbOVZJbLOmhXPfv50XMbCgBqFMst6SDbH+AeO2Y+VU97mYK1BZZPCBA=="
 }
