@@ -1,17 +1,17 @@
 {
  "product": "ALIEF_CADPRO",
- "version": "2.4.1",
+ "version": "2.4.2",
  "date": "2026-12-03",
- "notes": "Versi 2.4.1: tabel Excel disempurnakan setelah diuji dengan gambar pengguna - Ctrl+V kini menempel gambar camera / sel Excel ke gambar walau kursor di command line; teks rata tengah / kanan di sel dikenali dari garis tabel; isian sel digabung, garis tepi tidak ganda, tanda sudut sel tampil benar; bitmap OLE (logo) tampil. Termasuk semua perbaikan 2.4.0 (Save As DWG, wipeout, format MTEXT, buka .acp)",
+ "notes": "Versi 2.4.2: Save As DWG/DXF diperbaiki - gambar tidak lagi 'lari' di AutoCAD/ZWCAD (block dengan base point bukan 0,0,0 kini ditulis di tempatnya) dan simbol tidak lagi menjadi blok hijau (lubang/island hatch ditulis seperti AutoCAD); extents dan tampilan awal ikut ditulis; teks di dalam block bisa diklik dan diedit dengan klik 2x; Properties: Justify dan properti teks untuk banyak teks (*VARIES*). PENTING: simpan ulang DWG dari file .acp aslinya",
  "min_launcher": 1,
  "packages": [
   {
    "name": "app",
-   "file": "app-2.4.1.zip",
-   "size": 18789409,
-   "sha256": "7dc800d7f97b90a8f134fd13cc1762bb9cfbd4ce3795ac2c060baacb28defebf",
-   "url": "https://raw.githubusercontent.com/aliefen/alief-cadpro-update/main/app-2.4.1.zip"
+   "file": "app-2.4.2.zip",
+   "size": 18907370,
+   "sha256": "36c4f290ebe69a92a4ad78aed14dcec5bc525d1732ac56d3d61a0423a904cafd",
+   "url": "https://raw.githubusercontent.com/aliefen/alief-cadpro-update/main/app-2.4.2.zip"
   }
  ],
- "sig": "yPy7w40433if4HNQXoeKV3sb45GRGO3nMOtTJM/FQaSJuqHPL87/8n5++wYorDYUFXVTTYB1iS8MSBq4s8GADQ=="
+ "sig": "aSPBTVoLSBIiJcxMcnAHV0RrI8cC+HL6SYlnF/NiFPgitikjqS68W+BCCOdTaHf+Dznxa+TJMBLKuc00r5iWBQ=="
 }
