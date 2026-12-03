@@ -1,17 +1,17 @@
 {
  "product": "ALIEF_CADPRO",
- "version": "2.4.0",
+ "version": "2.4.1",
  "date": "2026-12-03",
- "notes": "Versi 2.4: Save As DWG diperbaiki (urutan isian seperti AutoCAD - simbol tidak lagi menjadi blok hijau, wipeout, polyline tebal, format MTEXT / tab / width factor); file .acp dibuka berdasarkan isi dengan pesan yang jelas; tabel Excel (objek OLE) dari DWG kini tampil dan sel Excel bisa di-paste (Ctrl+V) lengkap dengan warna dan garis; perintah WIPEOUT",
+ "notes": "Versi 2.4.1: tabel Excel disempurnakan setelah diuji dengan gambar pengguna - Ctrl+V kini menempel gambar camera / sel Excel ke gambar walau kursor di command line; teks rata tengah / kanan di sel dikenali dari garis tabel; isian sel digabung, garis tepi tidak ganda, tanda sudut sel tampil benar; bitmap OLE (logo) tampil. Termasuk semua perbaikan 2.4.0 (Save As DWG, wipeout, format MTEXT, buka .acp)",
  "min_launcher": 1,
  "packages": [
   {
    "name": "app",
-   "file": "app-2.4.0.zip",
-   "size": 18784639,
-   "sha256": "777dc49e756c3ce7bd749dff582c5f325a36a792fd86072e6fdd6d983e09d128",
-   "url": "https://raw.githubusercontent.com/aliefen/alief-cadpro-update/main/app-2.4.0.zip"
+   "file": "app-2.4.1.zip",
+   "size": 18789409,
+   "sha256": "7dc800d7f97b90a8f134fd13cc1762bb9cfbd4ce3795ac2c060baacb28defebf",
+   "url": "https://raw.githubusercontent.com/aliefen/alief-cadpro-update/main/app-2.4.1.zip"
   }
  ],
- "sig": "1Wl4+YCXF/1FrHo8FzZYhRenSzlRH0wQ5bYGnr3UvDUBBGb9nNhpgxd8sFGtDIj7WPjCmq21K8FIX6Y6PNUjCw=="
+ "sig": "yPy7w40433if4HNQXoeKV3sb45GRGO3nMOtTJM/FQaSJuqHPL87/8n5++wYorDYUFXVTTYB1iS8MSBq4s8GADQ=="
 }
